@@ -2,7 +2,7 @@
 
 A cute, magazine-style flip-through app of first-grade lesson ideas. Live site (GitHub Pages):
 
-https://anthonyjonesdavid-cmyk.github.io/lp-df5a03dd6780/
+https://anthonyjonesdavid-cmyk.github.io/lesson-ideas/
 
 ## What’s in this repo
 
